@@ -1,0 +1,11 @@
+# Keep extractions, raw recordings, previews and local credentials out of commits.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/tools/
+!/tools/prepare.py
+!/docs/
+!/docs/*.md
+!/data/
+!/data/*.zip.sha256
